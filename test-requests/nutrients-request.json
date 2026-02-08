@@ -1,0 +1,37 @@
+{
+  "food_name": "dishes",
+  "dishes": [
+    {
+      "dish_name": "Grilled chicken breast with white rice and steamed vegetables",
+      "confidence": 1,
+      "ingredients": [
+        {
+          "name": "Grilled chicken breast",
+          "quantity": 150,
+          "unit": "grams"
+        },
+        {
+          "name": "White rice",
+          "quantity": 150,
+          "unit": "grams"
+        },
+        {
+          "name": "Steamed vegetables (mixed)",
+          "quantity": 100,
+          "unit": "grams"
+        }
+      ],
+      "nutrition": {
+        "calories": 475,
+        "protein_g": 53.5,
+        "carbs_g": 49,
+        "fat_g": 7,
+        "sugar_g": 3,
+        "sodium_mg": 131
+      },
+      "allergens": [],
+      "serving_size": "One individual meal serving"
+    }
+  ],
+  "drinks": []
+}
